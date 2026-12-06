@@ -73,10 +73,11 @@
     left: 50%;
     transform: translateX(-50%);
     z-index: 10;
-    color: rgba(255, 255, 255, 0.48);
-    font-size: 11px;
-    letter-spacing: 0.12em;
-    text-transform: uppercase;
+    color: #ff70c8;
+    font-size: 16px;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+    text-transform: none;
     pointer-events: none;
     white-space: nowrap;
     transition: opacity 0.28s ease, transform 0.28s ease;
@@ -84,7 +85,7 @@
 </style>
 </head>
 <body>
-<div id="badge">Lily &middot; Point-Lines</div>
+<div id="badge">Зөвхөн баясгаланд</div>
 <canvas id="gl"></canvas>
 <nav id="ui" aria-label="Flower selector">
   <button class="pill active" data-flower="lily">Lily</button>
@@ -1228,7 +1229,7 @@ function applyFlowerGeometry(key) {
   badgeEl.style.opacity = '0';
   badgeEl.style.transform = 'translateX(-50%) translateY(-4px)';
   setTimeout(() => {
-    badgeEl.textContent = meta.label;
+    badgeEl.textContent = 'Зөвхөн баясгаланд';
     badgeEl.style.opacity = '1';
     badgeEl.style.transform = 'translateX(-50%) translateY(0)';
   }, 140);
