@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
-<title>Botanical Point-Lines Studio</title>
+<title>Хүний эрхийг хамгаалах олон улсын тогтолцоо</title>
 <style>
   * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
   html, body {
@@ -79,20 +79,23 @@
     color: transparent;
     -webkit-text-fill-color: transparent;
     text-shadow: 0 0 12px rgba(255, 106, 185, 0.55);
-    font-size: 22px;
+    font-size: clamp(14px, 4.2vw, 22px);
+    max-width: 90vw;
+    text-align: center;
+    line-height: 1.2;
     font-family: 'Palatino Linotype', Georgia, serif;
     font-style: italic;
     font-weight: 700;
     letter-spacing: 0.02em;
     text-transform: none;
     pointer-events: none;
-    white-space: nowrap;
+    white-space: normal;
     transition: opacity 0.28s ease, transform 0.28s ease;
   }
 </style>
 </head>
 <body>
-<div id="badge">Зөвхөн баясгаланд</div>
+<div id="badge">Хүний эрхийг хамгаалах олон улсын тогтолцоо</div>
 <canvas id="gl"></canvas>
 <nav id="ui" aria-label="Flower selector">
   <button class="pill active" data-flower="lily">Lily</button>
@@ -1236,7 +1239,7 @@ function applyFlowerGeometry(key) {
   badgeEl.style.opacity = '0';
   badgeEl.style.transform = 'translateX(-50%) translateY(-4px)';
   setTimeout(() => {
-    badgeEl.textContent = 'Зөвхөн баясгаланд';
+    badgeEl.textContent = 'Хүний эрхийг хамгаалах олон улсын тогтолцоо';
     badgeEl.style.opacity = '1';
     badgeEl.style.transform = 'translateX(-50%) translateY(0)';
   }, 140);
